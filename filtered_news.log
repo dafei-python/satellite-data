@@ -1,0 +1,68 @@
+# 筛选口径：仅保留发射类（国家/机构/公司、时间、火箭、载荷、数量、任务）与国际规则/监管类（发射、轨道、频率）；其余过滤。
+# 生成时间 2026-12-05 17:39（北京时间）；候选 65 条，保留 8 条，过滤 57 条。
+# 各源抓取/保留：Phys.org 30/0；SpaceNews 12/0；Spaceflight Now 10/5；国家航天局 3/3；NASA 10/0
+2026-12-03	SpaceNews	DROP	无发射或国际规则信号	Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware	https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/
+2026-12-03	SpaceNews	DROP	无发射或国际规则信号	The threats to space and the space industry in 2027	https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/
+2026-12-03	SpaceNews	DROP	无发射或国际规则信号	Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy	https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/
+2026-12-02	SpaceNews	DROP	无发射或国际规则信号	Basalt Space: Why we’re here.	https://spacenews.com/basalt-space-why-were-here/
+2026-12-02	SpaceNews	DROP	无发射或国际规则信号	Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit	https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/
+2026-12-01	SpaceNews	DROP	评论/观点/访谈类，不是发射或规则报道	What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists	https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/
+2026-12-01	SpaceNews	DROP	无发射或国际规则信号	Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering	https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/
+2026-11-30	SpaceNews	DROP	无发射或国际规则信号	OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight	https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/
+2026-11-27	SpaceNews	DROP	无发射或国际规则信号	Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates	https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/
+2026-11-26	SpaceNews	DROP	无发射或国际规则信号	The ‘bare-knuckled’ future of life in space with Tim Marshall	https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/
+2026-11-24	SpaceNews	DROP	无发射或国际规则信号	Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution	https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/
+2026-11-19	SpaceNews	DROP	无发射或国际规则信号	The sweet spot for constellation size	https://spacenews.com/the-sweet-spot-for-constellation-size/
+2026-12-04	Spaceflight Now	DROP	无发射或国际规则信号	Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral	https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/
+2026-12-01	Spaceflight Now	DROP	无发射或国际规则信号	Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket	https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/
+2026-11-28	Spaceflight Now	DROP	无发射或国际规则信号	NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station	https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/
+2026-11-28	Spaceflight Now	DROP	无发射或国际规则信号	Rocket Lab Electron launch marks new record for small-lift rocket	https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/
+2026-11-23	Spaceflight Now	DROP	标题含「billion」	NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles	https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/
+2026-12-04	Phys.org	DROP	无发射或国际规则信号	Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead	https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html
+2026-12-04	Phys.org	DROP	无发射或国际规则信号	Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas	https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html
+2026-12-04	Phys.org	DROP	无发射或国际规则信号	NASA volunteers tracked Artemis II, could help future missions	https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html
+2026-12-04	Phys.org	DROP	无发射或国际规则信号	Zapping moon dirt with electricity could keep future astronauts breathing	https://phys.org/news/2026-12-zapping-moon-dirt-electricity-future.html
+2026-12-04	Phys.org	DROP	无发射或国际规则信号	Designing the 'eyes' of NASA's next great space telescope	https://phys.org/news/2026-12-eyes-nasa-great-space-telescope.html
+2026-12-04	Phys.org	DROP	无发射或国际规则信号	The changing habitability of Mars and implications for finding life beyond Earth	https://phys.org/news/2026-12-habitability-mars-implications-life-earth.html
+2026-12-04	Phys.org	DROP	无发射或国际规则信号	NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon	https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html
+2026-12-03	Phys.org	DROP	评论/观点/访谈类，不是发射或规则报道	How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway	https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html
+2026-12-03	Phys.org	DROP	标题含「unveils」	Swarm unveils the impacts of different geomagnetic storms	https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html
+2026-12-03	Phys.org	DROP	标题含「reveal」	Simulations reveal the likely fate of Mercury's ejected mantle	https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html
+2026-12-03	Phys.org	DROP	无发射或国际规则信号	Milky Way's gravity is quietly making 'hot Jupiters,' study finds	https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html
+2026-12-03	Phys.org	DROP	无发射或国际规则信号	Greek astronaut shoots for the stars with first space foray	https://phys.org/news/2026-12-greek-astronaut-stars-space-foray.html
+2026-12-02	Phys.org	DROP	无发射或国际规则信号	Hundreds of black holes are revealing secrets of the universe	https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html
+2026-12-02	Phys.org	DROP	无发射或国际规则信号	Phosphorus compounds in Bennu samples hint at how organic molecules may have formed for life on Earth	https://phys.org/news/2026-12-phosphorus-compounds-bennu-samples-hint.html
+2026-12-02	Phys.org	DROP	评论/观点/访谈类，不是发射或规则报道	How dark matter could hide in cosmic reionization	https://phys.org/news/2026-12-dark-cosmic-reionization.html
+2026-12-02	Phys.org	DROP	无发射或国际规则信号	Dehydrated 'water bears' may be able to survive a millennium on Mars	https://phys.org/news/2026-12-dehydrated-survive-millennium-mars.html
+2026-12-02	Phys.org	DROP	无发射或国际规则信号	Multi-tier Newtonian Gravity models the universe's expansion as a network of interacting cosmic-web nodes	https://phys.org/news/2026-12-multi-tier-newtonian-gravity-universe.html
+2026-12-02	Phys.org	DROP	标题含「unveil」	Astronomers unveil the most precise 3D map of the Milky Way ever compiled	https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html
+2026-12-02	Phys.org	DROP	无发射或国际规则信号	DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater	https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html
+2026-12-02	Phys.org	DROP	无发射或国际规则信号	Gaia catalog adds stars, exoplanets and black holes	https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html
+2026-12-02	Phys.org	DROP	无发射或国际规则信号	Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope	https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html
+2026-12-01	Phys.org	DROP	无发射或国际规则信号	Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h	https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html
+2026-12-01	Phys.org	DROP	无发射或国际规则信号	Chandra uncovers dust-shrouded details in a high-mass X-ray binary	https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html
+2026-12-01	Phys.org	DROP	评论/观点/访谈类，不是发射或规则报道	When sunspots collide: Simulation captures massive solar explosions	https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html
+2026-12-01	Phys.org	DROP	无发射或国际规则信号	Exoplanet hazes may fuel prebiotic chemistry	https://phys.org/news/2026-12-exoplanet-hazes-fuel-prebiotic-chemistry.html
+2026-12-01	Phys.org	DROP	无发射或国际规则信号	Star cluster ages help reconstruct when one star engulfed its companion	https://phys.org/news/2026-12-star-cluster-ages-reconstruct-engulfed.html
+2026-12-01	Phys.org	DROP	无发射或国际规则信号	Simulated skies and real telescope data help AI pick out distant quasars	https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html
+2026-12-01	Phys.org	DROP	标题含「reveal」	Enceladus' icy plumes reveal secrets beneath its surface	https://phys.org/news/2026-12-enceladus-icy-plumes-reveal-secrets.html
+2026-12-01	Phys.org	DROP	无发射或国际规则信号	Tianma Radio Telescope uncovers a pulsar 'museum' of scintillation arcs	https://phys.org/news/2026-12-tianma-radio-telescope-uncovers-pulsar.html
+2026-12-01	Phys.org	DROP	无发射或国际规则信号	New model helps detect sources on degraded historical astronomical plates	https://phys.org/news/2026-12-sources-degraded-historical-astronomical-plates.html
+2026-12-05	NASA	DROP	无发射或国际规则信号	APOD: 2026 December 5 – MESSENGER’s First Day	https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/
+2026-12-05	NASA	DROP	无发射或国际规则信号	Sols 5091-5096: The Little Camera That Could	https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/
+2026-12-04	NASA	DROP	无发射或国际规则信号	Artemis III Crew Inspects Orion	https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/
+2026-12-04	NASA	DROP	无发射或国际规则信号	NASA, Italy to Provide Update on Moon Base Plans	https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/
+2026-12-04	NASA	DROP	无发射或国际规则信号	NASA Volunteers Tracked Artemis II, Could Help Future Missions	https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/
+2026-12-04	NASA	DROP	无发射或国际规则信号	APOD: 2026 December 4 – Northern Mercury from BepiColombo	https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/
+2026-12-04	NASA	DROP	无发射或国际规则信号	Major Storm Soaks Southern California	https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/
+2026-12-03	NASA	DROP	无发射或国际规则信号	NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years	https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/
+2026-12-03	NASA	DROP	无发射或国际规则信号	Pixels & Parcels – Managing New Mexico’s Water with Landsat	https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/
+2026-12-03	NASA	DROP	无发射或国际规则信号	First Portion of NASA Hybrid Jet Engine Project Yields Successes	https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/
+2026-12-04	Spaceflight Now	KEEP	launch	SpaceX launches Canadian radar-imaging satellites from Cape Canaveral	https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/
+2026-11-28	Spaceflight Now	KEEP	launch	SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network	https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/
+2026-11-26	Spaceflight Now	KEEP	launch	FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites	https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/
+2026-11-25	国家航天局	KEEP	launch	神舟二十四号载人飞船发射取得圆满成功	https://www.cnsa.gov.cn/n6758823/n6758838/c10818580/content.html
+2026-11-23	Spaceflight Now	KEEP	launch	SpaceX launches classified payload for the U.S. Space Force	https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/
+2026-11-23	Spaceflight Now	KEEP	launch	Arianespace launches 36 Amazon Leo sats amid rocket crunch	https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/
+2026-11-19	国家航天局	KEEP	launch	我国成功发射实践二十四号卫星	https://www.cnsa.gov.cn/n6758823/n6758838/c10813940/content.html
+2026-11-11	国家航天局	KEEP	launch	我国成功发射探源计划探路者卫星	https://www.cnsa.gov.cn/n6758823/n6758838/c10817340/content.html
