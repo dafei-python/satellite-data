@@ -1,0 +1,68 @@
+# 筛选口径：仅保留发射类（国家/机构/公司、时间、火箭、载荷、数量、任务）与国际规则/监管类（发射、轨道、频率）；其余过滤。
+# 生成时间 2026-12-19 14:47（北京时间）；候选 65 条，保留 9 条，过滤 56 条。
+# 各源抓取/保留：NASA 10/0；Phys.org 30/0；国家航天局 4/4；Spaceflight Now 10/5；SpaceNews 11/0
+2026-12-17	SpaceNews	DROP	无发射或国际规则信号	Using space to fix the weather forecast with Rei Goffer	https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/
+2026-12-17	SpaceNews	DROP	无发射或国际规则信号	Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem	https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/
+2026-12-17	SpaceNews	DROP	无发射或国际规则信号	Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission	https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/
+2026-12-16	SpaceNews	DROP	无发射或国际规则信号	MVPCU: The Game-Changing Centralized Power Conditioning Unit	https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/
+2026-12-16	SpaceNews	DROP	无发射或国际规则信号	Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities	https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/
+2026-12-16	SpaceNews	DROP	无发射或国际规则信号	The Space Industry’s Next Giant Leap Starts at Purdue	https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/
+2026-12-12	SpaceNews	DROP	评论/观点/访谈类，不是发射或规则报道	What comes next for the Space Development Agency	https://spacenews.com/what-comes-next-for-the-space-development-agency/
+2026-12-10	SpaceNews	DROP	无发射或国际规则信号	Space Force targets budget and procurement rules in next phase of reforms	https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
+2026-12-10	SpaceNews	DROP	标题含「acquisition」	A new test for Space Force acquisition	https://spacenews.com/a-new-test-for-space-force-acquisition/
+2026-12-09	SpaceNews	DROP	无发射或国际规则信号	Finding the gaps in space situational awareness	https://spacenews.com/finding-the-gaps-in-space-situational-awareness/
+2026-12-09	SpaceNews	DROP	无发射或国际规则信号	AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale	https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/
+2026-12-18	Spaceflight Now	DROP	无发射或国际规则信号	Live coverage: SpaceX to launch Amazon Leo satellites from Florida	https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/
+2026-12-18	Spaceflight Now	DROP	无发射或国际规则信号	SpaceX places first Starship booster on Florida launch pad ahead of testing	https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/
+2026-12-14	Spaceflight Now	DROP	无发射或国际规则信号	SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing	https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/
+2026-12-13	Spaceflight Now	DROP	无发射或国际规则信号	Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy	https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/
+2026-12-09	Spaceflight Now	DROP	无发射或国际规则信号	California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station	https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/
+2026-12-18	Phys.org	DROP	无发射或国际规则信号	Most small near-Earth asteroids are spinning wildly fast	https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html
+2026-12-18	Phys.org	DROP	无发射或国际规则信号	From auroras to ice: A possible pathway toward life's chemical beginnings	https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html
+2026-12-18	Phys.org	DROP	标题含「reveal」	Rocks found by Japan's lunar lander help to reveal the moon's mantle-crust evolution	https://phys.org/news/2026-12-japan-lunar-lander-reveal-moon.html
+2026-12-18	Phys.org	DROP	无发射或国际规则信号	Move over, 'Dune 3': Space worms splash down to support future moon missions	https://phys.org/news/2026-12-dune-space-worms-splash-future.html
+2026-12-18	Phys.org	DROP	无发射或国际规则信号	Peripheral expansion coexists with central rotation in Carina molecular cloud	https://phys.org/news/2026-12-peripheral-expansion-coexists-central-rotation.html
+2026-12-18	Phys.org	DROP	无发射或国际规则信号	Ancient galaxy offers clues to how the universe's first stars formed	https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html
+2026-12-18	Phys.org	DROP	标题含「billion」	Star that may be over 13 billion years old reveals an unexpected mix of elements	https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html
+2026-12-18	Phys.org	DROP	无发射或国际规则信号	Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there	https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates	https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html
+2026-12-17	Phys.org	DROP	评论/观点/访谈类，不是发射或规则报道	Could hungry Martian microbes be breathing in the Red Planet's thin air?	https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life	https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	A black hole with a smooth center can still be unstable inside at its inner horizon	https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	Let that zinc in: How the moon may have lost its light elements without a giant impact	https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics	https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	The Star of Bethlehem may not have been a real star	https://phys.org/news/2026-12-star-bethlehem-real.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	Hera closes in on worldlet in motion	https://phys.org/news/2026-12-hera-worldlet-motion.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals	https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	New stellar model makes sense of an 'impossible' galaxy	https://phys.org/news/2026-12-stellar-impossible-galaxy.html
+2026-12-17	Phys.org	DROP	无发射或国际规则信号	Heaviest known 'sleeping' black hole may be a relic of the young Milky Way	https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	Before you wish on a star, check out December's supermoon	https://phys.org/news/2026-12-star-december-supermoon.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	Semiconductor technology heads into space aboard new European weather satellite	https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	Global experts publish roadmap to strengthen resilience against space weather	https://phys.org/news/2026-12-global-experts-publish-roadmap-resilience.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	NASA's Hubble catches an exploding star	https://phys.org/news/2026-12-nasa-hubble-star.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	An unexpected radio signal from one of our nearest planet-hosting stars	https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	Clearest evidence yet of Milky Way's last 'galactic firework'	https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint	https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	Surprise find of pristine galaxy promises insights into first star formation	https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html
+2026-12-16	Phys.org	DROP	无发射或国际规则信号	Of 10 Dyson sphere candidates, two still show unexplained infrared signals	https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html
+2026-12-15	Phys.org	DROP	无发射或国际规则信号	NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land	https://phys.org/news/2026-12-nasa-narrowing-potential-sites-lunar.html
+2026-12-15	Phys.org	DROP	标题含「reveals」	Hubble reveals the darker side of star formation	https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html
+2026-12-19	NASA	DROP	无发射或国际规则信号	APOD: 2026 December 19 – Pinhole Panorama Solargraph	https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
+2026-12-19	NASA	DROP	无发射或国际规则信号	Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data	https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/
+2026-12-18	NASA	DROP	无发射或国际规则信号	Space Technology Early Stage Innovations Smallsat Technology Partnerships Released	https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/
+2026-12-18	NASA	DROP	无发射或国际规则信号	NASA-Supported Mission to Test Cryogenic Propellant Technologies	https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/
+2026-12-18	NASA	DROP	无发射或国际规则信号	NASA Takes Quantum Communications to Skies	https://www.nasa.gov/aeronautics/quantum-communications-first/
+2026-12-18	NASA	DROP	无发射或国际规则信号	Space Station Festivities	https://www.nasa.gov/image-article/space-station-festivities/
+2026-12-18	NASA	DROP	无发射或国际规则信号	NASA’s Dragonfly Gears Up to Probe Titan, Element by Element	https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/
+2026-12-18	NASA	DROP	无发射或国际规则信号	EIC: Earth Science Technology Office	https://science.nasa.gov/svs/eic-earth-science-technology-office/
+2026-12-18	NASA	DROP	标题含「Awards」	NASA Announces New Awards for 11 Innovative Aerospace Concepts	https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/
+2026-12-18	NASA	DROP	无发射或国际规则信号	Venus Atmosphere and Cloud Particle Sample Return for Astrobiology	https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/
+2026-12-17	Spaceflight Now	KEEP	launch	Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite	https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/
+2026-12-16	国家航天局	KEEP	launch	我国成功发射中国移动03星、泰景六号卫星	https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html
+2026-12-16	国家航天局	KEEP	launch	我国成功发射卫星互联网低轨31组卫星	https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html
+2026-12-16	Spaceflight Now	KEEP	launch	SpaceX Falcon launches data satellites for the U.S. Space Force	https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/
+2026-12-14	Spaceflight Now	KEEP	launch	SpaceX launches satellites for the Space Force to aid tracking airborne targets	https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/
+2026-12-11	国家航天局	KEEP	launch	我国成功发射高分七号02卫星	https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html
+2026-12-11	Spaceflight Now	KEEP	launch	Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket	https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/
+2026-12-10	国家航天局	KEEP	launch	我国成功发射遥感五十六号22-27星	https://www.cnsa.gov.cn/n6758823/n6758838/c10822520/content.html
+2026-12-10	Spaceflight Now	KEEP	launch	SpaceX launches classified payload for the National Reconnaissance Office	https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/
