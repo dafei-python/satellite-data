@@ -23,7 +23,9 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -465,16 +467,39 @@ def now_bj():
     return datetime.datetime.utcnow() + datetime.timedelta(hours=8)
 
 
-def fetch(url, dest, offline):
+def fetch(url, dest, offline, retries=3):
+    """下载单个数据源；失败做 3 次退避重试（2s / 4s / 8s）。
+
+    AIHOT 曾出现 HTTP 522（Cloudflare 回源超时），属于瞬时抖动，
+    直接抛异常会让整个快照当天停发。写入临时文件后原子替换，
+    失败时清掉半截缓存，保证下次不会误用。
+    """
     if offline and os.path.exists(dest):
         print("cached", dest)
         return
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     req = urllib.request.Request(url, headers={"User-Agent": "DCMap/1.0 (data builder)"})
-    print("fetch", url)
-    with urllib.request.urlopen(req, timeout=120) as r, open(dest + ".tmp", "wb") as f:
-        f.write(r.read())
-    os.replace(dest + ".tmp", dest)
+    print("fetch", url, flush=True)
+    last = None
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r, open(dest + ".tmp", "wb") as f:
+                f.write(r.read())
+            os.replace(dest + ".tmp", dest)
+            if attempt:
+                print(f"ok on attempt {attempt + 1}/{retries + 1}", flush=True)
+            return
+        except (urllib.error.URLError, OSError) as exc:
+            last = exc
+            try:
+                os.remove(dest + ".tmp")
+            except OSError:
+                pass
+            if attempt < retries:
+                wait = 2 ** (attempt + 1)  # 2s, 4s, 8s
+                print(f"attempt {attempt + 1}/{retries + 1} failed: {exc}; retry in {wait}s", flush=True)
+                time.sleep(wait)
+    raise RuntimeError(f"fetch failed after {retries + 1} attempts: {url}: {last}")
 
 
 def fetch_json(url, offline, dest):
