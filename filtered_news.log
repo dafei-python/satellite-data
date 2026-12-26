@@ -1,0 +1,64 @@
+# 筛选口径：仅保留发射类（国家/机构/公司、时间、火箭、载荷、数量、任务）与国际规则/监管类（发射、轨道、频率）；其余过滤。
+# 生成时间 2026-12-26 15:41（北京时间）；候选 61 条，保留 5 条，过滤 56 条。
+# 各源抓取/保留：SpaceNews 11/0；Phys.org 30/1；NASA 10/0；国家航天局 0/0；Spaceflight Now 10/4
+2026-12-22	SpaceNews	DROP	标题含「factory」	Italian startup Space Industries maps growth plans for new factory	https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/
+2026-12-22	SpaceNews	DROP	无发射或国际规则信号	Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat	https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/
+2026-12-17	SpaceNews	DROP	无发射或国际规则信号	Using space to fix the weather forecast with Rei Goffer	https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/
+2026-12-17	SpaceNews	DROP	无发射或国际规则信号	Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem	https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/
+2026-12-17	SpaceNews	DROP	无发射或国际规则信号	Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission	https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/
+2026-12-16	SpaceNews	DROP	无发射或国际规则信号	MVPCU: The Game-Changing Centralized Power Conditioning Unit	https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/
+2026-12-16	SpaceNews	DROP	无发射或国际规则信号	Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities	https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/
+2026-12-16	SpaceNews	DROP	无发射或国际规则信号	The Space Industry’s Next Giant Leap Starts at Purdue	https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/
+2026-12-12	SpaceNews	DROP	评论/观点/访谈类，不是发射或规则报道	What comes next for the Space Development Agency	https://spacenews.com/what-comes-next-for-the-space-development-agency/
+2026-12-10	SpaceNews	DROP	无发射或国际规则信号	Space Force targets budget and procurement rules in next phase of reforms	https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
+2026-12-10	SpaceNews	DROP	标题含「acquisition」	A new test for Space Force acquisition	https://spacenews.com/a-new-test-for-space-force-acquisition/
+2026-12-24	Spaceflight Now	DROP	无发射或国际规则信号	Stuck coolant line connector throws wrench into spacewalk timeline	https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/
+2026-12-24	Spaceflight Now	DROP	无发射或国际规则信号	NASA orders emergency spacewalks to replace space station cooling system pump	https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/
+2026-12-22	Spaceflight Now	DROP	无发射或国际规则信号	Double catch: historic milestone for SpaceX’s revolutionary Starship launcher	https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/
+2026-12-20	Spaceflight Now	DROP	无发射或国际规则信号	Arianespace launch of Metop-SGB1 delayed to January	https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/
+2026-12-18	Spaceflight Now	DROP	无发射或国际规则信号	SpaceX places first Starship booster on Florida launch pad ahead of testing	https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/
+2026-12-14	Spaceflight Now	DROP	无发射或国际规则信号	SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing	https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/
+2026-12-25	Phys.org	DROP	标题含「billion」	Two intensely star-forming galaxies confirmed in the universe's first billion years	https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html
+2026-12-24	Phys.org	DROP	无发射或国际规则信号	JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core	https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html
+2026-12-24	Phys.org	DROP	无发射或国际规则信号	Astronauts take Christmas Eve spacewalk to replace ISS cooling pump	https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html
+2026-12-24	Phys.org	DROP	无发射或国际规则信号	Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere	https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html
+2026-12-24	Phys.org	DROP	无发射或国际规则信号	Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests	https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html
+2026-12-24	Phys.org	DROP	无发射或国际规则信号	China's delayed uncrewed moon mission scheduled for 2027	https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html
+2026-12-23	Phys.org	DROP	无发射或国际规则信号	MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole	https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html
+2026-12-23	Phys.org	DROP	无发射或国际规则信号	NASA's Curiosity Mars rover sets record for longest-operating surface mission	https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html
+2026-12-23	Phys.org	DROP	评论/观点/访谈类，不是发射或规则报道	How to watch the last supermoon of the year	https://phys.org/news/2026-12-supermoon-year.html
+2026-12-23	Phys.org	DROP	无发射或国际规则信号	NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold	https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html
+2026-12-23	Phys.org	DROP	标题含「billion」	Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang	https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html
+2026-12-23	Phys.org	DROP	无发射或国际规则信号	SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability	https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Cosmic dust's journey from near the sun to interstellar space	https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Giant galaxies may grow in popcorn-like bursts, radio images suggest	https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Gravitational wave simulations can now start with chosen energy and angular momentum	https://phys.org/news/2026-12-gravitational-simulations-chosen-energy-angular.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Originally designed for Arecibo, radio instrument finds a new home at Hat Creek observatory	https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Samples suggest that meteorite IM1 was part of an interstellar object	https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	SpaceX catches Starship booster, setting stage for a rocket milestone	https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html
+2026-12-22	Phys.org	DROP	评论/观点/访谈类，不是发射或规则报道	How farming waste and fungi could help build habitats in outer space	https://phys.org/news/2026-12-farming-fungi-habitats-outer-space.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Hundreds of radio-loud supermassive black hole candidates discovered in the early universe	https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	New map of Lagoon Nebula solves decades-old cosmic mystery	https://phys.org/news/2026-12-lagoon-nebula-decades-cosmic-mystery.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Reverse shocks may explain soft X-rays from a supernova	https://phys.org/news/2026-12-reverse-soft-rays-supernova.html
+2026-12-22	Phys.org	DROP	评论/观点/访谈类，不是发射或规则报道	Why parasitic space aliens could be the real Grinches	https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html
+2026-12-22	Phys.org	DROP	评论/观点/访谈类，不是发射或规则报道	How NASA flies moon spacecraft for decades on 1 tank of fuel	https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Asteroid samples suggest half of Earth's mercury came from the outer solar system	https://phys.org/news/2026-12-asteroid-samples-earth-mercury-outer.html
+2026-12-22	Phys.org	DROP	无发射或国际规则信号	Euclid spots 10 possible new stellar streams in the Milky Way halo	https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html
+2026-12-21	Phys.org	DROP	无发射或国际规则信号	NASA Odyssey's final images of Mars show cratered landscape	https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html
+2026-12-21	Phys.org	DROP	无发射或国际规则信号	NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes	https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html
+2026-12-21	Phys.org	DROP	无发射或国际规则信号	The early universe may have created its own time machines, according to a new theoretical model	https://phys.org/news/2026-12-early-universe-machines-theoretical.html
+2026-12-26	NASA	DROP	无发射或国际规则信号	APOD: 2026 December 26 – Starry Night by Jean-François Millet	https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/
+2026-12-25	NASA	DROP	无发射或国际规则信号	APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel	https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
+2026-12-24	NASA	DROP	无发射或国际规则信号	NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere	https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/
+2026-12-24	NASA	DROP	无发射或国际规则信号	APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays	https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/
+2026-12-23	NASA	DROP	无发射或国际规则信号	Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars	https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/
+2026-12-23	NASA	DROP	无发射或国际规则信号	NASA’s MoonFall Lunar Drones Taking Shape at JPL	https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/
+2026-12-23	NASA	DROP	无发射或国际规则信号	NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission	https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/
+2026-12-23	NASA	DROP	无发射或国际规则信号	Christmas in Low Earth Orbit	https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/
+2026-12-23	NASA	DROP	无发射或国际规则信号	APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7	https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/
+2026-12-22	NASA	DROP	无发射或国际规则信号	NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage	https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/
+2026-12-22	Phys.org	KEEP	launch	SpaceX Starship blasts off on a test flight redo, booster returns to pad this time	https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html
+2026-12-20	Spaceflight Now	KEEP	launch	SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16	https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+2026-12-18	Spaceflight Now	KEEP	launch	SpaceX launches Amazon Leo satellites from Florida	https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/
+2026-12-17	Spaceflight Now	KEEP	launch	Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite	https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/
+2026-12-16	Spaceflight Now	KEEP	launch	SpaceX Falcon launches data satellites for the U.S. Space Force	https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/
